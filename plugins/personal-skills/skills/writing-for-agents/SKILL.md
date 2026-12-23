@@ -167,6 +167,8 @@ orientation.
 
 A handoff lets a fresh agent continue the work:
 
+- Open with the date and time, and say that its claims were true then: the
+  next agent checks branches, pull requests, and issues before acting on them.
 - Save it to the OS temp directory unless the owner names a place.
 - Name the skills the next agent should load.
 - Reference specs, plans, issues, commits, and diffs by path or URL; do not

@@ -1,18 +1,18 @@
 # Third-Party Notices
 
 This skill is informed by and adapts concepts from `writing-for-agents` in
-[`mattpocock/skills`](https://github.com/mattpocock/skills/tree/5863806/skills/productivity/writing-for-agents).
+[`mattpocock/skills`](https://github.com/mattpocock/skills/tree/688f28b/skills/productivity/writing-for-agents).
 
 The guidance on repairing existing automated checks is also informed by
 [`retro`](https://github.com/mattpocock/skills/blob/0243b6e/skills/in-progress/retro/SKILL.md).
 
 - Upstream path: `skills/productivity/writing-for-agents` in
   [`mattpocock/skills`](https://github.com/mattpocock/skills).
-- Last reviewed upstream commit: `5863806` (2026-11-13).
+- Last reviewed upstream commit: `688f28b` (2026-12-23).
 - The handoff guidance is adapted from `skills/productivity/handoff` in the
-  same repository, reviewed at `5863806`.
-- Upstream `retro` moved to `skills/engineering/retro` with no content change
-  by `4588b32`.
+  same repository, reviewed at `688f28b`.
+- Upstream `retro` moved to `skills/engineering/retro` by `4588b32`. Its only
+  change up to `688f28b` is wording.
 
 ## MIT License
 

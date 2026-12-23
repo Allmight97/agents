@@ -53,6 +53,9 @@ For guidance-only edits, run `git diff --check`, check changed pointers and
 removed terms, and confirm each relocated rule has one owner. These checks do
 not show that the model behaves better; report behavior claims as untested.
 
-For discovery behavior, consult the target client's current documentation:
+Claude Code reads `AGENTS.md` itself, nested files included, unless the working
+directory or a folder above it has a `CLAUDE.md`. Delete a `CLAUDE.md` that only
+imports `AGENTS.md`. For other discovery behavior, consult the target client's
+current documentation:
 [Codex AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md),
-[Claude Code guidance](https://code.claude.com/docs/en/best-practices#write-an-effective-claude-md).
+[Claude Code memory](https://code.claude.com/docs/en/memory).
