@@ -37,8 +37,8 @@ and stop.
 ## Shape lenses
 
 These judge the diff against the end state and do not depend on each other.
-When the client supports delegation, run each in its own subagent so one skill's
-criteria do not blur into another's.
+Run them one at a time and list each lens's candidates before starting the
+next, so one skill's criteria do not blur into another's.
 
 - **improve-codebase-architecture**, its Explore and Recommend steps, scoped
   to the modules the diff touches. Its candidates feed the dispositions below

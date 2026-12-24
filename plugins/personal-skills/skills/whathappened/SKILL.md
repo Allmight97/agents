@@ -8,6 +8,7 @@ description: >
   reaction / public opinion on X about a person, product, launch, or event.
   Grok Build only (requires native X tools). Neutral analyst tone. No discovery
   mode in v1.
+disable-model-invocation: true
 license: MIT. See LICENSE.txt
 compatibility: Grok Build (needs native X tools)
 metadata:

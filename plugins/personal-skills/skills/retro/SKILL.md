@@ -50,7 +50,7 @@ user picks candidates.
 ## Where each fix lives
 
 Review runs through `code-review`, which reads the `AGENTS.md` chain along the
-changed paths. Put a judgement rule there, in the nearest nested file; put a
+changed paths. Put a judgement rule there, in the nearest existing file; put a
 mechanical one in a check.
 
 - Docs are reference files that other files point to. Look for an existing doc

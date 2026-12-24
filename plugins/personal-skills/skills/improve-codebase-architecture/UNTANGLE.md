@@ -17,8 +17,6 @@ compaction and sessions.
 Useful aids:
 
 - Strip function bodies with a script so the whole codebase fits in context.
-- Have subagents summarize parts of the codebase so you can reason across all
-  of it.
 - Script a dependency graph of what imports what, and rerun it as you go.
 - Use git history as evidence of how often pieces change and what changes
   together.
@@ -50,9 +48,9 @@ in step 5 names them.
 
 ## 4. Check and repeat until done
 
-Search the result for special cases, hidden links, needless links, and
-surplus, then fix what they find: use fresh subagents where the client
-supports them, otherwise a fresh pass from the log alone. Stop only when:
+Make a fresh pass over the result, starting from the log alone. Search for
+special cases, hidden links, needless links, and surplus, then fix what you
+find. Stop only when:
 
 - every remaining special case is in the log with the requirement that keeps
   it;
