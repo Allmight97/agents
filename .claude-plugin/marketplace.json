@@ -48,6 +48,12 @@
       "category": "development"
     },
     {
+      "name": "instruction-guard",
+      "description": "Claude Code hook: before new wording enters CLAUDE.md, AGENTS.md, a skill or a rules file, the model first checks that the owner asked for it, then the owner sees the exact text and approves or declines it.",
+      "source": "./plugins/instruction-guard",
+      "category": "development"
+    },
+    {
       "name": "codex-review",
       "description": "Run an adversarial Codex review from Claude Code through one launcher: the repository stays read-only, heredocs, git and gh work, and the run is watched for timeout, stall, and an expired login. Not for Codex itself.",
       "source": "./plugins/codex-review",

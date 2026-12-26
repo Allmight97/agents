@@ -1,0 +1,6 @@
+This adds wording to a file that steers every later session. Check the added text against all four before resending:
+1. The owner asked in chat for this rule or this edit. A passing remark, a correction meant for today's task, or a lesson you drew yourself is not a request.
+2. It reads correctly alone, to an agent that never saw this chat: no one-off event, date, or unexplained reference.
+3. The code, a setting, a check, or an existing line does not already cover it.
+4. It does not steer the harness (subagents, watchers, named tools, model choice) unless the owner asked for exactly that.
+If one fails, leave the text out, carry on, and tell the owner in one line what you left out. If all pass, quote the owner's request in your message and resend the edit in the fewest words that work. The owner then sees the exact text and decides.

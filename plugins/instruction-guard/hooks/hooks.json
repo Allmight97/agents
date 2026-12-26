@@ -1,0 +1,17 @@
+{
+  "description": "instruction-guard: new wording in CLAUDE.md, AGENTS.md, skills and rules files goes back to the model once with the owner's criteria, then to the owner with the exact text.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Edit|Write|MultiEdit|Bash|Monitor)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}\"/scripts/guard.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

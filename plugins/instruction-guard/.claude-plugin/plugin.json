@@ -1,0 +1,16 @@
+{
+  "name": "instruction-guard",
+  "description": "Claude Code hook: before new wording enters CLAUDE.md, AGENTS.md, a skill or a rules file, the model first checks that the owner asked for it, then the owner sees the exact text and approves or declines it.",
+  "author": {
+    "name": "Allmight97",
+    "url": "https://github.com/Allmight97"
+  },
+  "homepage": "https://github.com/Allmight97/agents",
+  "repository": "https://github.com/Allmight97/agents",
+  "license": "MIT",
+  "keywords": [
+    "hooks",
+    "agents-md",
+    "claude-md"
+  ]
+}
