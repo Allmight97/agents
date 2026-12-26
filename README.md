@@ -18,7 +18,7 @@ Install through claude.ai, so one install reaches every surface:
 Installs attach to your account. Chat and Cowork use them directly; Claude Code
 syncs them at each start as `<plugin>@synced`.
 
-The mods and `issue-hygiene-reminder` are installed from the Claude Code
+The mods, `issue-hygiene-reminder` and `instruction-guard` are installed from the Claude Code
 command line today: `claude plugin marketplace add Allmight97/agents`, then
 `claude plugin install <plugin>@personal`.
 
@@ -46,6 +46,9 @@ Claude Code command line, Claude Code loads that copy and skips the synced one.
 - `issue-hygiene-reminder`: a command hook that reminds the model of the
   `issue-hygiene` rules before a GitHub issue write. Hooks run in Cowork and
   Claude Code, not in Chat.
+- `instruction-guard`: a command hook that shows the owner new wording before it
+  enters `CLAUDE.md`, `AGENTS.md`, a skill or a rules file. It runs in Claude
+  Code, not in Codex.
 - `codex-review`: a skill and launcher that runs an adversarial Codex review.
   It needs the Codex CLI on the machine.
 
