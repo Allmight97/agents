@@ -1,0 +1,6 @@
+---
+description: Treat dragging builds, tests, CI, and agent loops as bugs to diagnose and time
+alwaysApply: true
+---
+
+Slowness is a bug. When a build, test run, CI job, or agent loop drags or repeats the same slow step, find the bottleneck and fix it, and report before-and-after timings.
